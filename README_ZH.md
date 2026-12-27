@@ -1,5 +1,5 @@
 <p align="center">
-  <strong>🌐 语言切换：</strong> &nbsp;<a href="./README.md">English</a> &nbsp;|&nbsp; <strong>简体中文</strong>
+  <a href="./README.md">English</a> · <strong>简体中文</strong> · <a href="./README_ZH_TW.md">繁體中文</a> · <a href="./README_JA.md">日本語</a> · <a href="./README_KO.md">한국어</a> · <a href="./README_DE.md">Deutsch</a> · <a href="./README_FR.md">Français</a> · <a href="./README_ES.md">Español</a> · <a href="./README_IT.md">Italiano</a> · <a href="./README_NL.md">Nederlands</a>
 </p>
 
 # KeyEase顺手键 — Windows 转苹果电脑（Mac）第一款必装原生顺手工具
@@ -29,7 +29,7 @@
 - **苹果官方双重安全公证**：由 Apple Developer ID（主体 `Xiaolu Liu`，Team ID：`P7287ZBMR8`）签名并通过 `.app` 与 `.dmg` 苹果 Gatekeeper 双重公证，双击直接安装。
 - **全机型全系统通用**：原生支持 **Apple Silicon（M1 / M2 / M3 / M4 / M5 / M6 及新款）** 与 **Intel 芯片**，全面兼容 **macOS 12 Monterey ～ macOS 26 Tahoe**。
 - **100% 本地离线，隐私零上传**：不采集键盘输入记录、不上传截图与剪贴板内容、无第三方统计 SDK；首次激活后终身断网可用。
-- **透明买断，无任何月费订阅**：中国区 **¥29.9** / 海外区 **$4.99** 一次性永久买断，支持换新 Mac 免费自助解绑换机，并提供 [7 天无忧退款保障](https://shunshoujian.top/refund)。
+- **透明买断，无任何月费订阅**：中国区 **¥29.9** 一次性永久买断，支持换新 Mac 免费自助解绑换机，并提供 [7 天无忧退款保障](https://shunshoujian.top/refund)。
 
 ---
 
@@ -98,4 +98,3 @@ codesign -dvv /Applications/顺手键.app
 - 🌐 **官方网站**：https://shunshoujian.top
 - 🐛 **问题建议与讨论**：欢迎直接提交 [GitHub Issue](../../issues)
 - ✉️ **中国区售后邮箱**：`172213288@qq.com`
-- ✉️ **海外用户支持邮箱**：`mluuliu14@gmail.com`

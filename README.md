@@ -1,15 +1,15 @@
 <p align="center">
-  <strong>🌐 Language:</strong> &nbsp;<strong>English</strong> &nbsp;|&nbsp; <a href="./README_ZH.md">简体中文（中文官方说明）</a>
+  <strong>English</strong> · <a href="./README_ZH.md">简体中文</a> · <a href="./README_ZH_TW.md">繁體中文</a> · <a href="./README_JA.md">日本語</a> · <a href="./README_KO.md">한국어</a> · <a href="./README_DE.md">Deutsch</a> · <a href="./README_FR.md">Français</a> · <a href="./README_ES.md">Español</a> · <a href="./README_IT.md">Italiano</a> · <a href="./README_NL.md">Nederlands</a>
 </p>
 
-# KeyEase for macOS (KeyEase顺手键)
+# KeyEase for macOS
 
 > **Official Website (10 Languages)**: https://shunshoujian.top  
 > **Latest Release (`v4.2`, Apple Double-Notarized Universal DMG, 3.49 MB)**: https://api.shunshoujian.top/download/latest.dmg  
 > **Release Log & SHA-256 Verification**: https://shunshoujian.top/changelog  
 > **Legal & Transparency**: [Privacy Policy](https://shunshoujian.top/privacy) · [Terms of Service](https://shunshoujian.top/terms) · [7-Day Refund Policy](https://shunshoujian.top/refund)
 
-**KeyEase** (Chinese name: **KeyEase顺手键 / KeyEase順手鍵**) is an ultra-lightweight, pure native Swift macOS utility built for Windows users switching to **MacBook Air, MacBook Pro, Mac mini (M1–M6+), iMac, Mac Studio, or Intel Macs**.
+**KeyEase** is an ultra-lightweight, pure native Swift macOS utility built for Windows users switching to **MacBook Air, MacBook Pro, Mac mini (M1–M6+), iMac, Mac Studio, or Intel Macs**.
 
 Instead of installing heavy Windows virtual machines or writing fragile Karabiner JSON scripts, KeyEase restores complete Windows keyboard muscle memory in 10 seconds — without modifying macOS system files.
 
@@ -28,9 +28,9 @@ Instead of installing heavy Windows virtual machines or writing fragile Karabine
 - **Ultra-Light Native Swift**: Only **3.49 MB** Universal Binary (`arm64` + `x86_64`), ~30–60 MB quiet background RAM, zero Electron, zero Chromium, zero ads.
 - **Officially Apple Double-Notarized**: Signed with Apple Developer ID (`Xiaolu Liu`, Team ID: `P7287ZBMR8`) and double-notarized (`.app` & `.dmg`) by Apple Gatekeeper.
 - **Broad Hardware & OS Compatibility**: Works on **Apple Silicon (M1, M2, M3, M4, M5, M6 & newer)** and **Intel Macs**, **macOS 12 Monterey through macOS 26 Tahoe**.
-- **10 Built-In Languages**: `English`, `简体中文`, `繁體中文`, `日本語`, `한국어`, `Deutsch`, `Français`, `Español`, `Italiano`, `Nederlands`.
+- **10 Built-In Languages**: English, Simplified Chinese, Traditional Chinese, Japanese, Korean, German, French, Spanish, Italian, and Dutch.
 - **100% Local & Privacy-First**: Zero keystroke logging, zero screenshot or clipboard cloud upload, zero tracking SDKs. Works permanently offline after one-time activation.
-- **Fair One-Time Lifetime Purchase**: **$4.99 USD** (International) / **¥29.9 CNY** (China) — no subscription, 1-click self-service device transfer, backed by a [7-Day Refund Policy](https://shunshoujian.top/refund).
+- **Fair One-Time Lifetime Purchase**: **$4.99 USD** — no subscription, 1-click self-service device transfer, backed by a [7-Day Refund Policy](https://shunshoujian.top/refund).
 
 ---
 
@@ -40,7 +40,7 @@ Instead of installing heavy Windows virtual machines or writing fragile Karabine
    - `Ctrl + C / V / X / Z / Y (Redo) / A / S / F / W / T`, `Ctrl + Shift + V` plain-text paste, `Ctrl + Shift + T` reopen closed tab, `F5` / `Ctrl + F5` browser refresh.
    - `Home` / `End` line navigation and `Ctrl + Arrow / Backspace / Delete` word editing.
    - Finder: `Enter` to open, `F2` to rename, `Delete` (or `Backspace` on MacBook) to move to Trash, and **`Ctrl + X` → `Ctrl + V` Cut & Move files**.
-   - Automatic smart bypass for Terminal, SSH, VMs, Remote Desktop (TeamViewer, AnyDesk, RustDesk, ToDesk), and games.
+   - Automatic smart bypass for Terminal, SSH, VMs, Remote Desktop (TeamViewer, AnyDesk, RustDesk), and games.
 
 2. **True Windows MRU `Alt + Tab` Window Switcher**
    - Pure AppKit centered multi-row card grid following genuine Windows Most-Recently-Used window order.
@@ -54,7 +54,7 @@ Instead of installing heavy Windows virtual machines or writing fragile Karabine
    - Native `FinderSync` extension generates real ECMA-376 `.xlsx` and `.docx` files on Desktop, local folders, iCloud Drive, and OneDrive without requiring Office installed.
 
 5. **Reliable Multi-IME Input Source Switching (`Ctrl + Shift` / `Win + Space`)**
-   - Smoothly cycles between keyboard layouts and international/CJK input methods across macOS 12–26.
+   - Smoothly cycles between keyboard layouts and international input methods across macOS 12–26.
 
 6. **Optional Local Clipboard History (`Alt + V` / `Option + V`)**
    - Off by default (`0 RAM` when off); enable anytime to keep 10–50 local text & screenshot entries with timestamps, click-to-zoom image preview, one-click copy (including direct paste to Desktop), and automatic password-manager concealment skip.
@@ -79,8 +79,7 @@ Verify independently in macOS Terminal:
 
 ```bash
 shasum -a 256 ShunShouJian-v4.2.dmg
-spctl --assess --type execute --verbose /Applications/顺手键.app
-codesign -dvv /Applications/顺手键.app
+spctl --assess --type open --context context:primary-signature --verbose ShunShouJian-v4.2.dmg
 ```
 
 ---
@@ -89,7 +88,7 @@ codesign -dvv /Applications/顺手键.app
 
 - **v4.2 (2026-12-26)**: Added HID-level priority channel for enabled screenshot & global hotkeys; dual-arch universal build (`3.49 MB`), Apple double-notarized.
 - **v4.1 (2026-12-26)**: Enabled direct `Ctrl + V` pasting of screenshots & clipboard history images onto Desktop / Finder folders; upgraded in-app feedback uploads with >250 KB auto-compression and parallel HTTP/2 transport.
-- **v4.0 (2026-12-26)**: Unified `KeyEase` / `KeyEase顺手键` branding and clean native-only 10-language menus.
+- **v4.0 (2026-12-26)**: Unified clean international branding and native-only 10-language menus.
 - **v3.9 (2026-12-25)**: Launched 10-language internationalization with on-demand zero-bloat JSON loading.
 
 Full changelog & checksum archive: https://shunshoujian.top/changelog
@@ -105,7 +104,7 @@ No. KeyEase runs natively on macOS (~50 MB RAM) and gives you familiar Windows s
 Yes. Every release is a Universal Binary (`arm64` + `x86_64`) supporting macOS 12 Monterey through macOS 26 Tahoe.
 
 **Q: How is KeyEase licensed?**  
-One-time lifetime purchase (**$4.99 USD** international / **¥29.9 CNY** China), no recurring subscription, offline permanent activation, free self-service transfer when switching Macs, and a 7-day refund guarantee.
+One-time lifetime purchase (**$4.99 USD**), no recurring subscription, offline permanent activation, free self-service transfer when switching Macs, and a 7-day refund guarantee.
 
 ---
 
@@ -115,5 +114,4 @@ We reply to every email and GitHub Issue within **24 hours**:
 
 - 🌐 **Official Website**: https://shunshoujian.top
 - 🐛 **Bug Reports & Suggestions**: Open a [GitHub Issue](../../issues)
-- ✉️ **International Support**: `mluuliu14@gmail.com`
-- ✉️ **China Support (中文售后)**: `172213288@qq.com`
+- ✉️ **Support Email**: `mluuliu14@gmail.com`
