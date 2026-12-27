@@ -29,7 +29,7 @@
 - **苹果官方双重安全公证**：由 Apple Developer ID（主体 `Xiaolu Liu`，Team ID：`P7287ZBMR8`）签名并通过 `.app` 与 `.dmg` 苹果 Gatekeeper 双重公证，双击直接安装。
 - **全机型全系统通用**：原生支持 **Apple Silicon（M1 / M2 / M3 / M4 / M5 / M6 及新款）** 与 **Intel 芯片**，全面兼容 **macOS 12 Monterey ～ macOS 26 Tahoe**。
 - **100% 本地离线，隐私零上传**：不采集键盘输入记录、不上传截图与剪贴板内容、无第三方统计 SDK；首次激活后终身断网可用。
-- **透明买断，无任何月费订阅**：中国区 **¥29.9** 一次性永久买断，支持换新 Mac 免费自助解绑换机，并提供 [7 天无忧退款保障](https://shunshoujian.top/refund)。
+- **透明买断，无任何月费订阅**：中国区 **¥69.9** 一次性永久买断，支持换新 Mac 免费自助解绑换机，并提供 [7 天无忧退款保障](https://shunshoujian.top/refund)。
 
 ---
 

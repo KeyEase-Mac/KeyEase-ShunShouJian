@@ -20,7 +20,7 @@
 3. **Capture d'écran annotée 120 Hz (`Ctrl + Alt + A`)** : flèches, cadres, floutage, texte et épingles à l'écran. Collez avec `Ctrl+V` dans les messageries **et directement en fichier `.png` sur le Bureau ou dans le Finder**.
 4. **Clic droit Finder : Nouveau Excel (`.xlsx`) & Word (`.docx`)** : fonctionne sur le Bureau, dossiers locaux, iCloud Drive et OneDrive sans Office installé.
 5. **Changement de langue clavier fiable (`Ctrl + Shift`)** et **historique du presse-papiers local en option (`Alt + V`, désactivé par défaut, ignore les mots de passe)**.
-6. **100 % local, notarisé Apple, achat unique** : signé Apple Developer ID (`Xiaolu Liu / P7287ZBMR8`), ~50 Mo de RAM. **4,99 $ USD** à vie (sans abonnement, transfert gratuit de Mac).
+6. **100 % local, notarisé Apple, achat unique** : signé Apple Developer ID (`Xiaolu Liu / P7287ZBMR8`), ~50 Mo de RAM. **9,99 $ USD** à vie (sans abonnement, transfert gratuit de Mac).
 
 ![4 Solutions Compared](./comparison-fr.jpg)
 

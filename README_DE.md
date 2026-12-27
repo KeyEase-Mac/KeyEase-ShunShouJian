@@ -20,7 +20,7 @@
 3. **Blitzschnelle Screenshot-Anmerkungen (`Ctrl + Alt + A`)**: Pfeile, Rahmen, Unschärfe, Text & angepinnte Bilder. Mit `Ctrl+V` direkt in Chats **und direkt als `.png`-Datei auf den Schreibtisch oder in Finder-Ordner** einfügen.
 4. **Finder-Rechtsklick: Neue Excel- (`.xlsx`) & Word-Datei (`.docx`)**: Native FinderSync-Erweiterung für Schreibtisch, lokale Ordner, iCloud Drive & OneDrive — ganz ohne installiertes Office.
 5. **Zuverlässiger Tastaturlayout-Wechsel (`Ctrl + Shift`)** & **optionaler lokaler Zwischenablageverlauf (`Alt + V`, standardmäßig aus, überspringt Passwortmanager)**.
-6. **100 % lokal, Apple-notarisiert, Einmalkauf**: Signiert mit Apple Developer ID (`Xiaolu Liu / P7287ZBMR8`), ~50 MB RAM, DSGVO-freundlich (keine Cloud-Uploads). **4,99 USD** Einmalkauf ohne Abo inkl. kostenlosem Gerätewechsel.
+6. **100 % lokal, Apple-notarisiert, Einmalkauf**: Signiert mit Apple Developer ID (`Xiaolu Liu / P7287ZBMR8`), ~50 MB RAM, DSGVO-freundlich (keine Cloud-Uploads). **9,99 USD** Einmalkauf ohne Abo inkl. kostenlosem Gerätewechsel.
 
 ![4 Solutions Compared](./comparison-de.jpg)
 

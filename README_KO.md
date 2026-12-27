@@ -20,7 +20,7 @@
 3. **120Hz 무깜빡임 주석 스크린샷 & 화면 고정 (`Ctrl + Alt + A`)**: 화살표·도형·모자이크·텍스트·고정 핀 지원. 캡처 후 `Ctrl+V`로 메신저는 물론 **바탕화면/Finder 폴더에 바로 `.png` 파일로 붙여넣기** 가능.
 4. **Finder 우클릭으로 새 Excel(`.xlsx`) / Word(`.docx`) 생성**: Office 미설치 환경에서도 바탕화면·로컬 폴더·iCloud·OneDrive에서 즉시 생성.
 5. **안정적인 입력기 전환 (`Ctrl + Shift`)** 및 **로컬 클립보드 기록 (`Alt + V`, 기본 꺼짐 메모리 0, 비밀번호 자동 건너뛰기)**.
-6. **초경량·공식 공증·평생 소장**: Apple Developer ID(`Xiaolu Liu / P7287ZBMR8`) 이중 공증, 백그라운드 메모리 약 50 MB, 100% 로컬 오프라인 작동. **$4.99 USD** 일회성 평생 구매(구독 없음, 기기 변경 무료 해제 지원).
+6. **초경량·공식 공증·평생 소장**: Apple Developer ID(`Xiaolu Liu / P7287ZBMR8`) 이중 공증, 백그라운드 메모리 약 50 MB, 100% 로컬 오프라인 작동. **$9.99 USD** 일회성 평생 구매(구독 없음, 기기 변경 무료 해제 지원).
 
 ![4 Solutions Compared](./comparison-ko.jpg)
 

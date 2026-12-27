@@ -30,7 +30,7 @@ Instead of installing heavy Windows virtual machines or writing fragile Karabine
 - **Broad Hardware & OS Compatibility**: Works on **Apple Silicon (M1, M2, M3, M4, M5, M6 & newer)** and **Intel Macs**, **macOS 12 Monterey through macOS 26 Tahoe**.
 - **10 Built-In Languages**: English, Simplified Chinese, Traditional Chinese, Japanese, Korean, German, French, Spanish, Italian, and Dutch.
 - **100% Local & Privacy-First**: Zero keystroke logging, zero screenshot or clipboard cloud upload, zero tracking SDKs. Works permanently offline after one-time activation.
-- **Fair One-Time Lifetime Purchase**: **$4.99 USD** — no subscription, 1-click self-service device transfer, backed by a [7-Day Refund Policy](https://shunshoujian.top/refund).
+- **Fair One-Time Lifetime Purchase**: **$9.99 USD** — no subscription, 1-click self-service device transfer, backed by a [7-Day Refund Policy](https://shunshoujian.top/refund).
 
 ---
 
@@ -104,7 +104,7 @@ No. KeyEase runs natively on macOS (~50 MB RAM) and gives you familiar Windows s
 Yes. Every release is a Universal Binary (`arm64` + `x86_64`) supporting macOS 12 Monterey through macOS 26 Tahoe.
 
 **Q: How is KeyEase licensed?**  
-One-time lifetime purchase (**$4.99 USD**), no recurring subscription, offline permanent activation, free self-service transfer when switching Macs, and a 7-day refund guarantee.
+One-time lifetime purchase (**$9.99 USD**), no recurring subscription, offline permanent activation, free self-service transfer when switching Macs, and a 7-day refund guarantee.
 
 ---
 

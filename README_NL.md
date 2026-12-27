@@ -20,7 +20,7 @@
 3. **120 Hz screenshot met annotaties (`Ctrl + Alt + A`)**: pijlen, kaders, blur, tekst en vastgepinde afbeeldingen. Plak met `Ctrl+V` in chatapps **én direct als `.png`-bestand op het Bureaublad of in Finder-mappen**.
 4. **Finder-rechtsklik: Nieuw Excel- (`.xlsx`) & Word-bestand (`.docx`)**: werkt op het Bureaublad, lokale mappen, iCloud Drive en OneDrive zonder Office.
 5. **Betrouwbaar wisselen van invoerbron (`Ctrl + Shift`)** & **optionele lokale klembordgeschiedenis (`Alt + V`, standaard uit, slaat wachtwoorden automatisch over)**.
-6. **100% lokaal, Apple-genotariseerd, eenmalige aankoop**: ondertekend met Apple Developer ID (`Xiaolu Liu / P7287ZBMR8`), ~50 MB RAM. **$4,99 USD** levenslang (geen abonnement, gratis overzetten naar een nieuwe Mac).
+6. **100% lokaal, Apple-genotariseerd, eenmalige aankoop**: ondertekend met Apple Developer ID (`Xiaolu Liu / P7287ZBMR8`), ~50 MB RAM. **$9,99 USD** levenslang (geen abonnement, gratis overzetten naar een nieuwe Mac).
 
 ![4 Solutions Compared](./comparison-nl.jpg)
 

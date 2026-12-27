@@ -20,7 +20,7 @@
 3. **120Hz ゼロフラッシュ注釈スクリーンショット（`Ctrl + Alt + A` / `Win + Shift + S`）**：矢印・枠線・モザイク・文字入れ・画面ピン留め対応。`Ctrl+V` でチャットアプリにも**デスクトップ／Finder フォルダへ直接 `.png` 貼り付け**も可能。
 4. **Finder 右クリックで Excel（`.xlsx`）/ Word（`.docx`）を新規作成**：Office 未インストールでも標準ファイルを即生成（iCloud / OneDrive 対応）。
 5. **安定した入力ソース切替（`Ctrl + Shift`）** ＆ **オフライン対応クリップボード履歴（`Alt + V`、初期設定オフでメモリ消費ゼロ、パスワード自動除外）**。
-6. **軽量・安全・買い切り**：Apple Developer ID（`Xiaolu Liu / P7287ZBMR8`）二重公証済み、バックグラウンドメモリ約 50 MB、完全オフライン動作。**$4.99 USD** の一回買い切り（サブスクなし、Mac 買い替え時の無料移行対応）。
+6. **軽量・安全・買い切り**：Apple Developer ID（`Xiaolu Liu / P7287ZBMR8`）二重公証済み、バックグラウンドメモリ約 50 MB、完全オフライン動作。**$9.99 USD** の一回買い切り（サブスクなし、Mac 買い替え時の無料移行対応）。
 
 ![4 Solutions Compared](./comparison-ja.jpg)
 

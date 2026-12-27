@@ -20,7 +20,7 @@
 3. **Screenshot con annotazioni a 120 Hz (`Ctrl + Alt + A`)**: frecce, riquadri, mosaico, testo e immagini fissate sullo schermo. Con `Ctrl+V` incolli nelle chat **e direttamente come file `.png` sulla Scrivania o nelle cartelle del Finder**.
 4. **Clic destro nel Finder: Nuovo Excel (`.xlsx`) e Word (`.docx`)**: funziona su Scrivania, cartelle locali, iCloud Drive e OneDrive anche senza Office installato.
 5. **Cambio tastiera affidabile (`Ctrl + Shift`)** e **cronologia appunti locale opzionale (`Alt + V`, disattivata di default, ignora le password)**.
-6. **100% locale, notarizzato Apple, acquisto unico**: firmato Apple Developer ID (`Xiaolu Liu / P7287ZBMR8`), ~50 MB di RAM. **4,99 $ USD** a vita (nessun abbonamento, trasferimento gratuito di Mac).
+6. **100% locale, notarizzato Apple, acquisto unico**: firmato Apple Developer ID (`Xiaolu Liu / P7287ZBMR8`), ~50 MB di RAM. **9,99 $ USD** a vita (nessun abbonamento, trasferimento gratuito di Mac).
 
 ![4 Solutions Compared](./comparison-it.jpg)
 

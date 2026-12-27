@@ -20,7 +20,7 @@
 3. **Capturas con anotaciones a 120 Hz (`Ctrl + Alt + A`)**: flechas, recuadros, mosaico, texto y pines flotantes. Pega con `Ctrl+V` en chats **y directamente como archivo `.png` en el Escritorio o carpetas del Finder**.
 4. **Clic derecho en Finder: Nuevo Excel (`.xlsx`) y Word (`.docx`)**: funciona en Escritorio, carpetas locales, iCloud Drive y OneDrive sin tener Office instalado.
 5. **Cambio estable de idioma de teclado (`Ctrl + Shift`)** e **historial local del portapapeles opcional (`Alt + V`, desactivado por defecto, ignora contraseñas)**.
-6. **100 % local, notarizado por Apple, pago único**: firmado con Apple Developer ID (`Xiaolu Liu / P7287ZBMR8`), ~50 MB de RAM. **$4.99 USD** de por vida (sin suscripción, transferencia gratuita al cambiar de Mac).
+6. **100 % local, notarizado por Apple, pago único**: firmado con Apple Developer ID (`Xiaolu Liu / P7287ZBMR8`), ~50 MB de RAM. **$9.99 USD** de por vida (sin suscripción, transferencia gratuita al cambiar de Mac).
 
 ![4 Solutions Compared](./comparison-es.jpg)
 
