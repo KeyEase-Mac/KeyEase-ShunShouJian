@@ -11,7 +11,7 @@
 
 **KeyEase** is een ultralichte, 100% native Swift-tool voor iedereen die overstapt van Windows naar **MacBook Air, MacBook Pro, Mac mini (M1–M6+), iMac of Intel Mac**. Zonder zware virtuele machines of ingewikkelde scripts herstelt KeyEase binnen 10 seconden vertrouwde Windows-sneltoetsen, echt `Alt+Tab` tussen vensters, screenshots met aantekeningen en rechtsklikken «Nieuw Excel-/Word-bestand» in Finder.
 
-![KeyEase 6 Core Features](./features-overview.jpg)
+![KeyEase 6 Core Features](./features-nl.jpg)
 
 ## 🚀 6 kernfuncties
 
@@ -22,7 +22,7 @@
 5. **Betrouwbaar wisselen van invoerbron (`Ctrl + Shift`)** & **optionele lokale klembordgeschiedenis (`Alt + V`, standaard uit, slaat wachtwoorden automatisch over)**.
 6. **100% lokaal, Apple-genotariseerd, eenmalige aankoop**: ondertekend met Apple Developer ID (`Xiaolu Liu / P7287ZBMR8`), ~50 MB RAM. **$4,99 USD** levenslang (geen abonnement, gratis overzetten naar een nieuwe Mac).
 
-![4 Solutions Compared](./comparison.jpg)
+![4 Solutions Compared](./comparison-nl.jpg)
 
 ## 🔒 Beveiliging & SHA-256-controle (`v4.2`)
 

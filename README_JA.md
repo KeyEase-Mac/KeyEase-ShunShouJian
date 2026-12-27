@@ -11,7 +11,7 @@
 
 **KeyEase** は、Windows から **MacBook Air / MacBook Pro / Mac mini（M1〜M6+）/ iMac / Intel Mac** に乗り換えたユーザーのための超軽量ネイティブ Swift ユーティリティです。仮想マシンや複雑な設定スクリプトなしで、インストール後わずか 10 秒で慣れ親しんだ Windows のショートカット操作、`Alt+Tab` ウィンドウ切替、注釈付きスクリーンショット、Finder 右クリックでの Excel / Word 新規作成を実現します。
 
-![KeyEase 6 Core Features](./features-overview.jpg)
+![KeyEase 6 Core Features](./features-ja.jpg)
 
 ## 🚀 6つの主な機能
 
@@ -22,7 +22,7 @@
 5. **安定した入力ソース切替（`Ctrl + Shift`）** ＆ **オフライン対応クリップボード履歴（`Alt + V`、初期設定オフでメモリ消費ゼロ、パスワード自動除外）**。
 6. **軽量・安全・買い切り**：Apple Developer ID（`Xiaolu Liu / P7287ZBMR8`）二重公証済み、バックグラウンドメモリ約 50 MB、完全オフライン動作。**$4.99 USD** の一回買い切り（サブスクなし、Mac 買い替え時の無料移行対応）。
 
-![4 Solutions Compared](./comparison.jpg)
+![4 Solutions Compared](./comparison-ja.jpg)
 
 ## 🔒 セキュリティと SHA-256 検証（`v4.2`）
 

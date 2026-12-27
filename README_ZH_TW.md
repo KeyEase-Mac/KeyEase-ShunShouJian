@@ -11,7 +11,7 @@
 
 **KeyEase順手鍵**（海外版名 **KeyEase**）是專為從 Windows 換到 **MacBook Air、MacBook Pro、Mac mini（M1–M6+）、iMac、Mac Studio 與 Intel Mac** 的使用者打造的純原生 Swift 輕量工具。無需安裝沉重的 Windows 雙系統或撰寫複雜腳本，安裝後 10 秒即可找回熟悉的 Windows 快捷鍵、視窗級 `Alt+Tab`、截圖標註直貼桌面與右鍵新建 Excel / Word。
 
-![KeyEase順手鍵 6 大核心功能](./features-overview-zh.jpg)
+![KeyEase順手鍵 6 大核心功能](./features-zh-tw.jpg)
 
 ## 🚀 六大核心功能
 
@@ -22,7 +22,7 @@
 5. **多輸入法穩切（`Ctrl + Shift`）** 與 **可選本機複製紀錄查詢（`Alt + V`，預設關閉零記憶體占用）**。
 6. **100% 本地離線運行與一次買斷**：蘋果 Developer ID（`Xiaolu Liu / P7287ZBMR8`）雙重公證、背景記憶體僅 ~50 MB；一次買斷（中文區 **¥29.9** / 海外區 **$4.99**），無月費訂閱、支援自助換機解綁。
 
-![4 種改鍵方案對比](./comparison-zh.jpg)
+![4 種改鍵方案對比](./comparison-zh-tw.jpg)
 
 ## 🔒 官方公證與 SHA-256 校驗（`v4.2`）
 
