@@ -5,7 +5,8 @@
 # KeyEase voor macOS — Vertrouwde Windows-sneltoetsen direct op je Mac
 
 > **Officiële website (10 talen)**: https://shunshoujian.top  
-> **Nieuwste door Apple genotariseerde Universal-versie (`v4.2`, 3,49 MB)**: https://api.shunshoujian.top/download/latest.dmg  
+> **Nieuwste door Apple genotariseerde Universal-versie (`v4.3`, 3,59 MB)**: https://api.shunshoujian.top/download/latest.dmg  
+> **7 dagen gratis proberen (zonder creditcard)**: Download en probeer alle functies 7 dagen gratis — daarna eenmalig **$9,99 USD** zonder abonnement.  
 > **Changelog & SHA-256-verificatie**: https://shunshoujian.top/changelog  
 > **Transparantie**: [Privacybeleid](https://shunshoujian.top/privacy) · [Voorwaarden](https://shunshoujian.top/terms) · [7 dagen geld terug](https://shunshoujian.top/refund)
 
@@ -24,14 +25,14 @@
 
 ![4 Solutions Compared](./comparison-nl.jpg)
 
-## 🔒 Beveiliging & SHA-256-controle (`v4.2`)
+## 🔒 Beveiliging & SHA-256-controle (`v4.3`)
 
-- **Bestand**: `ShunShouJian-v4.2.dmg` (`3.658.782` bytes / `3,49 MB`)
-- **SHA-256**: `df4ad1232e1976809d00a48b7c43a29b2f371f9da45d60767bbd773337dc25ac`
+- **Bestand**: `ShunShouJian-v4.3.dmg` (`3.766.368` bytes / `3,59 MB`)
+- **SHA-256**: `30cd0c696026cf56daf7b64b7ee364aaac51b419f7ff1be17f2230ad5467f0c1`
 
 ```bash
-shasum -a 256 ShunShouJian-v4.2.dmg
-spctl --assess --type open --context context:primary-signature --verbose ShunShouJian-v4.2.dmg
+shasum -a 256 ShunShouJian-v4.3.dmg
+spctl --assess --type open --context context:primary-signature --verbose ShunShouJian-v4.3.dmg
 ```
 
 ## 💬 Ondersteuning (antwoord binnen 24 uur)

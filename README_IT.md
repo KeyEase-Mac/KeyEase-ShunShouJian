@@ -5,7 +5,8 @@
 # KeyEase per macOS — Scorciatoie Windows subito pronte sul tuo Mac
 
 > **Sito ufficiale (10 lingue)**: https://shunshoujian.top  
-> **Ultima versione universale notarizzata Apple (`v4.2`, 3,49 MB)**: https://api.shunshoujian.top/download/latest.dmg  
+> **Ultima versione universale notarizzata Apple (`v4.3`, 3,59 MB)**: https://api.shunshoujian.top/download/latest.dmg  
+> **Prova gratuita di 7 giorni (senza carta)**: Scarica e prova tutte le funzioni gratis per 7 giorni, poi acquisto una tantum di **$9,99 USD** senza abbonamento.  
 > **Cronologia versioni & SHA-256**: https://shunshoujian.top/changelog  
 > **Trasparenza**: [Privacy](https://shunshoujian.top/privacy) · [Termini](https://shunshoujian.top/terms) · [Rimborso 7 giorni](https://shunshoujian.top/refund)
 
@@ -24,14 +25,14 @@
 
 ![4 Solutions Compared](./comparison-it.jpg)
 
-## 🔒 Sicurezza e verifica SHA-256 (`v4.2`)
+## 🔒 Sicurezza e verifica SHA-256 (`v4.3`)
 
-- **File**: `ShunShouJian-v4.2.dmg` (`3.658.782` byte / `3,49 MB`)
-- **SHA-256**: `df4ad1232e1976809d00a48b7c43a29b2f371f9da45d60767bbd773337dc25ac`
+- **File**: `ShunShouJian-v4.3.dmg` (`3.766.368` byte / `3,59 MB`)
+- **SHA-256**: `30cd0c696026cf56daf7b64b7ee364aaac51b419f7ff1be17f2230ad5467f0c1`
 
 ```bash
-shasum -a 256 ShunShouJian-v4.2.dmg
-spctl --assess --type open --context context:primary-signature --verbose ShunShouJian-v4.2.dmg
+shasum -a 256 ShunShouJian-v4.3.dmg
+spctl --assess --type open --context context:primary-signature --verbose ShunShouJian-v4.3.dmg
 ```
 
 ## 💬 Supporto (risposta entro 24 ore)

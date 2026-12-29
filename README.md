@@ -5,7 +5,8 @@
 # KeyEase for macOS
 
 > **Official Website (10 Languages)**: https://shunshoujian.top  
-> **Latest Release (`v4.2`, Apple Double-Notarized Universal DMG, 3.49 MB)**: https://api.shunshoujian.top/download/latest.dmg  
+> **Latest Release (`v4.3`, Apple Double-Notarized Universal DMG, 3.59 MB)**: https://api.shunshoujian.top/download/latest.dmg  
+> **Free 7-Day Trial (No Card Required)**: Download, open KeyEase, and try all 6 features free for 7 days — then unlock permanently for **$9.99 USD** one-time (no subscription).  
 > **Release Log & SHA-256 Verification**: https://shunshoujian.top/changelog  
 > **Legal & Transparency**: [Privacy Policy](https://shunshoujian.top/privacy) · [Terms of Service](https://shunshoujian.top/terms) · [7-Day Refund Policy](https://shunshoujian.top/refund)
 
@@ -25,12 +26,12 @@ Instead of installing heavy Windows virtual machines or writing fragile Karabine
 
 ## ✨ Why KeyEase?
 
-- **Ultra-Light Native Swift**: Only **3.49 MB** Universal Binary (`arm64` + `x86_64`), ~30–60 MB quiet background RAM, zero Electron, zero Chromium, zero ads.
+- **Ultra-Light Native Swift**: Only **3.59 MB** Universal Binary (`arm64` + `x86_64`), ~30–60 MB quiet background RAM, zero Electron, zero Chromium, zero ads.
 - **Officially Apple Double-Notarized**: Signed with Apple Developer ID (`Xiaolu Liu`, Team ID: `P7287ZBMR8`) and double-notarized (`.app` & `.dmg`) by Apple Gatekeeper.
 - **Broad Hardware & OS Compatibility**: Works on **Apple Silicon (M1, M2, M3, M4, M5, M6 & newer)** and **Intel Macs**, **macOS 12 Monterey through macOS 26 Tahoe**.
 - **10 Built-In Languages**: English, Simplified Chinese, Traditional Chinese, Japanese, Korean, German, French, Spanish, Italian, and Dutch.
 - **100% Local & Privacy-First**: Zero keystroke logging, zero screenshot or clipboard cloud upload, zero tracking SDKs. Works permanently offline after one-time activation.
-- **Fair One-Time Lifetime Purchase**: **$9.99 USD** — no subscription, 1-click self-service device transfer, backed by a [7-Day Refund Policy](https://shunshoujian.top/refund).
+- **Free 7-Day Trial + Fair One-Time Lifetime Purchase**: Try all features free for 7 days (no card required), then **$9.99 USD** once — no subscription, 1-click self-service device transfer, backed by a [7-Day Refund Policy](https://shunshoujian.top/refund).
 
 ---
 
@@ -71,22 +72,23 @@ Instead of installing heavy Windows virtual machines or writing fragile Karabine
 
 Every official release is signed with Apple Developer ID (`Xiaolu Liu`, Team ID: `P7287ZBMR8`), Hardened Runtime, and double-notarized (`.app` + `.dmg`) by Apple Gatekeeper.
 
-- **Latest Version**: `v4.2` (`Build 420`)
-- **File**: `ShunShouJian-v4.2.dmg` (`3,658,782` bytes / `3.49 MB`)
-- **SHA-256**: `df4ad1232e1976809d00a48b7c43a29b2f371f9da45d60767bbd773337dc25ac`
+- **Latest Version**: `v4.3` (`Build 430`)
+- **File**: `ShunShouJian-v4.3.dmg` (`3,766,368` bytes / `3.59 MB`)
+- **SHA-256**: `30cd0c696026cf56daf7b64b7ee364aaac51b419f7ff1be17f2230ad5467f0c1`
 
 Verify independently in macOS Terminal:
 
 ```bash
-shasum -a 256 ShunShouJian-v4.2.dmg
-spctl --assess --type open --context context:primary-signature --verbose ShunShouJian-v4.2.dmg
+shasum -a 256 ShunShouJian-v4.3.dmg
+spctl --assess --type open --context context:primary-signature --verbose ShunShouJian-v4.3.dmg
 ```
 
 ---
 
 ## 📝 Recent Changelog
 
-- **v4.2 (2026-12-26)**: Added HID-level priority channel for enabled screenshot & global hotkeys; dual-arch universal build (`3.49 MB`), Apple double-notarized.
+- **v4.3 (2026-12-28)**: Instant smooth first launch (background permission & icon prewarming), built-in **no-card 7-day free trial**, 10-language native macOS permission prompts, and refined `Ctrl+Shift` input switching (`3.59 MB`, Apple double-notarized).
+- **v4.2 (2026-12-26)**: Added HID-level priority channel for enabled screenshot & global hotkeys; dual-arch universal build (`3.59 MB`), Apple double-notarized.
 - **v4.1 (2026-12-26)**: Enabled direct `Ctrl + V` pasting of screenshots & clipboard history images onto Desktop / Finder folders; upgraded in-app feedback uploads with >250 KB auto-compression and parallel HTTP/2 transport.
 - **v4.0 (2026-12-26)**: Unified clean international branding and native-only 10-language menus.
 - **v3.9 (2026-12-25)**: Launched 10-language internationalization with on-demand zero-bloat JSON loading.

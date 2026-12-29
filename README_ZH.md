@@ -5,7 +5,8 @@
 # KeyEase顺手键 — Windows 转苹果电脑（Mac）第一款必装原生顺手工具
 
 > **官方网站（支持 10 国语言）**：https://shunshoujian.top  
-> **最新苹果公证通用版（`v4.2`，仅 3.49 MB）**：https://api.shunshoujian.top/download/latest.dmg  
+> **最新苹果公证通用版（`v4.3`，仅 3.59 MB）**：https://api.shunshoujian.top/download/latest.dmg  
+> **免绑卡免费试用 7 天**：下载安装后直接一键开启 **7 天全功能免费试用（免绑卡、免注册）**，满意后再一次性买断（**¥69.9**，无任何订阅）。  
 > **历史更新日志与 SHA-256 校验**：https://shunshoujian.top/changelog  
 > **公开条款与保障**：[隐私政策](https://shunshoujian.top/privacy) · [服务条款](https://shunshoujian.top/terms) · [7 天无忧退款政策](https://shunshoujian.top/refund)
 
@@ -25,11 +26,11 @@
 
 ## ✨ 为什么选择 KeyEase顺手键？
 
-- **极简原生超轻量**：纯 Swift 原生编译，全机型双架构安装包仅 **3.49 MB**，后台常驻内存仅约 **30～60 MB**，零 Electron、零广告、不卡顿。
+- **极简原生超轻量**：纯 Swift 原生编译，全机型双架构安装包仅 **3.59 MB**，后台常驻内存仅约 **30～60 MB**，零 Electron、零广告、不卡顿。
 - **苹果官方双重安全公证**：由 Apple Developer ID（主体 `Xiaolu Liu`，Team ID：`P7287ZBMR8`）签名并通过 `.app` 与 `.dmg` 苹果 Gatekeeper 双重公证，双击直接安装。
 - **全机型全系统通用**：原生支持 **Apple Silicon（M1 / M2 / M3 / M4 / M5 / M6 及新款）** 与 **Intel 芯片**，全面兼容 **macOS 12 Monterey ～ macOS 26 Tahoe**。
 - **100% 本地离线，隐私零上传**：不采集键盘输入记录、不上传截图与剪贴板内容、无第三方统计 SDK；首次激活后终身断网可用。
-- **透明买断，无任何月费订阅**：中国区 **¥69.9** 一次性永久买断，支持换新 Mac 免费自助解绑换机，并提供 [7 天无忧退款保障](https://shunshoujian.top/refund)。
+- **免绑卡试用 7 天 + 透明买断**：下载即可免费试用 7 天，满意后中国区 **¥69.9** 一次性永久买断，支持换新 Mac 免费自助解绑换机，并提供 [7 天无忧退款保障](https://shunshoujian.top/refund)。
 
 ---
 
@@ -67,15 +68,15 @@
 
 ## 🔒 官方公证与 SHA-256 哈希核验
 
-- **当前最新版**：`v4.2`（Build `420`）
-- **安装包文件名**：`ShunShouJian-v4.2.dmg`（`3,658,782` 字节 / `3.49 MB`）
-- **SHA-256 校验值**：`df4ad1232e1976809d00a48b7c43a29b2f371f9da45d60767bbd773337dc25ac`
+- **当前最新版**：`v4.3`（Build `430`）
+- **安装包文件名**：`ShunShouJian-v4.3.dmg`（`3,766,368` 字节 / `3.59 MB`）
+- **SHA-256 校验值**：`30cd0c696026cf56daf7b64b7ee364aaac51b419f7ff1be17f2230ad5467f0c1`
 - **苹果开发者证书主体**：`Developer ID Application: Xiaolu Liu (P7287ZBMR8)`
 
 下载后可在终端亲自核验真伪：
 
 ```bash
-shasum -a 256 ShunShouJian-v4.2.dmg
+shasum -a 256 ShunShouJian-v4.3.dmg
 spctl --assess --type execute --verbose /Applications/顺手键.app
 codesign -dvv /Applications/顺手键.app
 ```
@@ -84,6 +85,7 @@ codesign -dvv /Applications/顺手键.app
 
 ## 📝 最近版本更新记录
 
+- **v4.3（2026-12-28）**：双击秒开启动加速（系统权限检测与窗口预热移至后台）、上线 **免绑卡 7 天全功能免费试用**、补齐全 10 语种 macOS 原生权限弹窗提示，并优化 `Ctrl+Shift` 切输入法与访达右键并发建档（`3.59 MB`，苹果双重公证）。
 - **v4.2（2026-12-26）**：新增 HID 硬件最底层热键优先通道，在顺手键内开启的截图与全局热键优先响应，关掉开关或加入避让名单即刻原样归还。
 - **v4.1（2026-12-26）**：彻底打通截图与复制记录图片直接 `Ctrl + V` 粘贴到桌面与访达文件夹；问题反馈支持 >250 KB 大图自动压缩与多图并发极速上传。
 - **v4.0（2026-12-26）**：品牌标识升级为 `KeyEase顺手键` / `KeyEase`，10 国语言菜单去除冗长国家后缀。
